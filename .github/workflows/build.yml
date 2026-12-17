@@ -1,3 +1,10 @@
+name: build
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+
 jobs:
   build:
     runs-on: ubuntu-latest
